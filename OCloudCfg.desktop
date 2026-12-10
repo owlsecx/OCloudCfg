@@ -1,0 +1,13 @@
+#!/usr/bin/env xdg-open
+
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=OCloudCfg
+Comment=Offline cloud IaC & config security auditor (Terraform / CloudFormation / Kubernetes)
+Exec=OCloudCfg
+Icon=/usr/share/icons/Owl.png
+Terminal=true
+Categories=OScan;
+Keywords=OCloudCfg;owlsec;security;cloud;iac;terraform;cloudformation;kubernetes;cis;
+StartupNotify=true

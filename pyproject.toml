@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ocloudcfg"
+version = "1.0.1"
+description = "Offline cloud IaC & config security auditor — Terraform / CloudFormation / Kubernetes / Dockerfile, CIS rule packs, scoring, remediation and SARIF"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "GPL-3.0" }
+authors = [{ name = "khaled.s.haddad" }]
+keywords = ["iac", "terraform", "cloudformation", "kubernetes", "cis", "security", "sarif", "cloud", "owlsec"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://owlsec.org"
+
+[project.scripts]
+ocloudcfg = "ocloudcfg.__main__:main"
+
+[tool.setuptools]
+packages = ["ocloudcfg"]
